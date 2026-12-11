@@ -1,0 +1,202 @@
+{
+  "reference_utc": "2026-11-06T03:00:00+00:00",
+  "days_without_access": 180,
+  "custom_limit_bytes": 1048576,
+  "files": 558,
+  "directories": 60,
+  "bytes": 124206815,
+  "categories": {
+    "ArquivoVazio": {
+      "files": 9,
+      "bytes": 0
+    },
+    "CopiaBackupOuTemporario": {
+      "files": 5,
+      "bytes": 168
+    },
+    "SinalTemporal": {
+      "files": 3,
+      "bytes": 20
+    }
+  },
+  "above_custom_limit": 57,
+  "incompatible_files": [
+    "08_Nomes\\ documento.txt",
+    "08_Nomes\\arquivo_vti_2026.txt"
+  ],
+  "incompatible_directories": [
+    "08_Nomes\\pasta_vti_"
+  ],
+  "duplicate_groups": [
+    {
+      "bytes_each": 2097152,
+      "sha256": "cab57ab0a1bd0cc02c4cd7a7d677c21360373e9de47fa06dc5516c055ebf7ef5",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_00\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_00\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_00\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2097279,
+      "sha256": "0421ef27e0c212755c61166debc19471d302c191bb86ed7232448b349adcebab",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_01\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_01\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_01\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2097406,
+      "sha256": "68c41d3de3f6a13fbdb1877f6eecd020025323c0af62c9b380a90f14cfdbe828",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_02\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_02\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_02\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2097533,
+      "sha256": "d93c2e041b225cb25fea088446fb06a13866d61b96f964aafc0649c985bff350",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_03\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_03\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_03\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2097660,
+      "sha256": "d7c9b1d08389f6effb1ba6f31459b1c0f0098951ac949c78fb10291cb59eb68f",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_04\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_04\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_04\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2097787,
+      "sha256": "c91c1b28be84a4e839e9d27b66e4cbcfa1d3c6bec7377384de4f331f1ea086a3",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_05\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_05\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_05\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2097914,
+      "sha256": "db72e74e3f35f46400172419594dfeedd26e2445767e3f633fe7fd6977a22f16",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_06\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_06\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_06\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098041,
+      "sha256": "5a6f6720f1bd3672e3d6171a5d424d62490d36a7e75aae82f97b98e0e602aa18",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_07\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_07\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_07\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098168,
+      "sha256": "8d304fae1495ba397a4ef528e91451c304ab9262435f573e85f824288d49ac77",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_08\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_08\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_08\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098295,
+      "sha256": "f2e540f68b8d6945049d25b0582441b284a58a05384eacf89d44e45065a72295",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_09\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_09\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_09\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098422,
+      "sha256": "e26ecab0ffc06828a6738a5617bdfd7ece459fa8e1e67fe05a72da2e7079387e",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_10\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_10\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_10\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098549,
+      "sha256": "cd0d93e777147eccc16662c6ab1086fa2fa05c3798a8fd18d1eefc9318b22d60",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_11\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_11\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_11\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098676,
+      "sha256": "cb81f6a77f00078bd9d67a6a164f2cc105137669f2d896a4413ae996dffa16a4",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_12\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_12\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_12\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098803,
+      "sha256": "aedd9ad7119eef661777fed03482762156d1c6366a2df07a21a8d6a41ec99f70",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_13\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_13\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_13\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2098930,
+      "sha256": "451d36b2c2d91d0d4207e53d964f3436c85d5a2dbb238e8466ed74af939ed875",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_14\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_14\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_14\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 2099057,
+      "sha256": "27aa80fcbf0ce31ec178637bfa46175f0220cf40f313db4f7bd20d64dbd4eb31",
+      "members": [
+        "02_Duplicatas_exatas\\Grupo_15\\documento_1.txt",
+        "02_Duplicatas_exatas\\Grupo_15\\documento_2.txt",
+        "02_Duplicatas_exatas\\Grupo_15\\documento_3.txt"
+      ]
+    },
+    {
+      "bytes_each": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "members": [
+        "04_Vazios\\vazio_00.txt",
+        "04_Vazios\\vazio_01.txt",
+        "04_Vazios\\vazio_02.txt",
+        "04_Vazios\\vazio_03.txt",
+        "04_Vazios\\vazio_04.txt",
+        "04_Vazios\\vazio_05.txt",
+        "04_Vazios\\vazio_06.txt",
+        "04_Vazios\\vazio_07.txt",
+        "04_Vazios\\vazio_com_sobreposicao.tmp"
+      ]
+    }
+  ],
+  "duplicate_members": 57,
+  "potential_additional_copies": 40,
+  "potential_redundant_bytes": 67139344,
+  "files_manifest": "manifesto.jsonl",
+  "virtual_cases_required": [
+    "Forbidden Windows filename punctuation: metadata only",
+    "Trailing ASCII space: metadata only",
+    "SPO 250GiB boundaries: metadata only",
+    "Azure 4TiB boundaries: metadata only",
+    "Missing access date: metadata only"
+  ]
+}

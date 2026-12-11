@@ -1,0 +1,13 @@
+{
+  "ensaio": "EXP-20261121-COMUM-05",
+  "arquivos": 24632,
+  "grupos": 1319,
+  "membros": 11966,
+  "fora_dos_grupos": 12666,
+  "VP": 11966,
+  "VN": 12666,
+  "FP": 0,
+  "FN": 0,
+  "copias_excedentes": 10647,
+  "bytes_excedentes": 1299345058
+}
